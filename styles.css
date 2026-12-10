@@ -256,7 +256,9 @@ body {
   padding: 0 8px 8px;
   margin: 0;
   transform: rotateZ(90deg);
-  overflow-x: scroll;
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
 }
 
 .back-content p {
